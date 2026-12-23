@@ -86,6 +86,8 @@ The segmentation records identify Meta's SAM 3.1 Multiplex model (`sam3.1_multip
 
 When using this repository, cite the accompanying manuscript, *Analysis of binding-site occupancy on DNA origami in atomic force microscopy images*, and [ORBA](https://github.com/Markus-Auer/orba). Final bibliographic details will be added when available.
 
-ORBA is distributed under Apache License 2.0. Licensing of the evaluation scripts is pending confirmation by the copyright holders. Redistribution and reuse terms for the AFM images, project databases, annotations, exported tables, detection files and derived results require separate confirmation by the research data rights holders.
+The evaluation code and research materials in this repository for which the authors hold the necessary licensing rights are published under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE). This permits sharing and adaptation for non-commercial purposes under the license terms, including attribution. The separately maintained source-available ORBA software is also licensed under CC BY-NC 4.0 for its authors’ own licensed material.
+
+Third-party materials and any separately licensed content retain their applicable license terms and attribution requirements. Any additional permissions required for reuse must be obtained from the relevant rights holders.
 
 We acknowledge Meta's SAM 3.1 model used to generate the saved segmentation results. SAM3 software and checkpoints are distributed separately under the [SAM License](https://github.com/facebookresearch/sam3/blob/main/LICENSE).
